@@ -17,6 +17,7 @@ namespace tools{
 	template<  typename StepSuiteType >
 	void initSteps( StepSuiteType& stepSuite )
 	{
+		stepSuite.clear();
 		stepSuite.addStep( epg::step::factoryNew< InitNetPointAdjacency >() );
 		stepSuite.addStep( epg::step::factoryNew< PointMatching >() );
 	}
